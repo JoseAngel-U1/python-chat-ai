@@ -1,0 +1,1 @@
+"""#! Lógica de negocio: API, configuración y modelos de datos."""

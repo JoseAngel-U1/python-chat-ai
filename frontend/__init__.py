@@ -1,0 +1,1 @@
+"""#! Capa de UI: ventanas, widgets y estilos (PySide6)."""

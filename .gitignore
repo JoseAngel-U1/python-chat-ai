@@ -1,0 +1,68 @@
+# ───────────────────────────────────────────────────────────────
+#  Chat AI — .gitignore
+#  Pensado para este proyecto: Python + PySide6 + config local.
+# ───────────────────────────────────────────────────────────────
+
+# ── Credenciales / configuración local ─────────────────────────
+# Contiene la API key del usuario en texto plano.
+# NUNCA debe commitearse. Cada usuario debe crear el suyo.
+chat_config.json
+
+# ── Historial de chat exportado ────────────────────────────────
+# Si el usuario exporta conversaciones con "Guardar chat",
+# quedan como .txt / .md en la raíz o donde elija.
+chat_*.txt
+chat_*.md
+
+# ── Python estándar ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Entornos virtuales ──────────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ── Editores / IDEs ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── PySide6 / Qt ────────────────────────────────────────────────
+*.qmlc
+*.jsc
+.qmake.stash
+.moc/
+.ui/
+.uic/
+.qrc/
+
+# ── Logs y archivos temporales ──────────────────────────────────
+*.log
+*.tmp
+*.bak
